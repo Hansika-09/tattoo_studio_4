@@ -1,0 +1,47 @@
+.why-us-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.why-us-desc {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.reason-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.reason-icon {
+  color: var(--color-gold);
+}
+
+.why-us-image {
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.why-us-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+@media (max-width: 992px) {
+  .why-us-container {
+    grid-template-columns: 1fr;
+  }
+}
